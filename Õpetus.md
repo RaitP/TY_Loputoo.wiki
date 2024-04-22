@@ -99,6 +99,50 @@ Siin õpetuses ...
 23. ![kasutaja](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_40_12.png)
 24. Valmis
 
+## Plex media serveri installlerimine
+1. Minna lingile https://www.plex.tv/media-server-downloads/, sealt valida “Plex media server” valiku alt valida Linux, “Choose Distribution” alt valida Ubuntu (16.04+) / Debian (8+) - Intel/AMD 64-bit
+2. 
+3. Minna “download kausta” ja teha parem klikk failil mille äsja alla laadisime ning sealt valida “Open With Other Application”
+4.
+5. Järgmiseks valida Software install ja seejärel Select
+6.
+7. Järgmiseks vajutame “Install”
+8.
+9. Sisestame kasutaja parooli ja vajutame “Authenticate”
+10.
+11. Nüüd on vaja sisetada mõned käsklused
+```
+mkdir /home/server/sambashare/Plex
+mkdir /home/server/sambashare/Plex/Movies
+mkdir /home/server/sambashare/Plex/Shows
+sudo usermod -a -G server plex
+sudo chmod -R 750 /home/server
+sudo service plexmediaserver restart
+```
+12. Järgmiseks vajutame 9 täpi peale all vasakul nurgas ning otsime sealt “Plex media Serveri üles”
+13. pilt
+14. Nüüd tuleb luua Plex konto ja sisse logida
+15. pilt
+16.Kui konto tehtud ja sisse logitud tuleb ette selline aken siit peab valima “Got it”
+17. pilt
+18. Järgmises aknas sisestame seadme nime ja võtame ära linnukese “Allow me to accsess my medaia outside my home” ja vajutame next
+19. pilt
+20. Järgmises aknas lisame meedia kogud vajutades “Add library”
+21. pilt
+22. Esimesena lisame filmi katakloogi ja vajutame next
+23. pilt
+24. Otsime üles Movies kausta /home/server/sambashare/Plex/Movies vajutades nupule “browse for movies folder” ning pärast kausta leidmist “Save changes”
+25. Teeme sama seriaalidega ehk TV showsiga 
+26. Kui seriaalid on tehtud vajutame next
+27. pilt
+28. Nüüd peab ainult vajutama veel done
+29. pilt
+30. valmis võib hakata lisama filme ja seriaale vastavasse kausta
+
+
+
+
+
 
 
 
