@@ -103,13 +103,13 @@ Siin õpetuses ...
 1. Minna lingile https://www.plex.tv/media-server-downloads/, sealt valida “Plex media server” valiku alt valida Linux, “Choose Distribution” alt valida Ubuntu (16.04+) / Debian (8+) - Intel/AMD 64-bit
 2. 
 3. Minna “download kausta” ja teha parem klikk failil mille äsja alla laadisime ning sealt valida “Open With Other Application”
-4.
+4.![application](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_15.png)
 5. Järgmiseks valida Software install ja seejärel Select
-6.
+6.![select](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_28.png)
 7. Järgmiseks vajutame “Install”
-8.
+8.![install](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_55.png)
 9. Sisestame kasutaja parooli ja vajutame “Authenticate”
-10.
+10.![auth](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_45_15.png)
 11. Nüüd on vaja sisetada mõned käsklused
 ```
 mkdir /home/server/sambashare/Plex
@@ -120,35 +120,22 @@ sudo chmod -R 750 /home/server
 sudo service plexmediaserver restart
 ```
 12. Järgmiseks vajutame 9 täpi peale all vasakul nurgas ning otsime sealt “Plex media Serveri üles”
-13. pilt
+13. ![plex](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_47_22.png)
 14. Nüüd tuleb luua Plex konto ja sisse logida
-15. pilt
-16.Kui konto tehtud ja sisse logitud tuleb ette selline aken siit peab valima “Got it”
-17. pilt
+15. ![konto](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_48_26.png)
+16.Kui konto tehtud ja sisse logitud tuleb ette selline aken, siit peab valima “Got it”
+17. ![got_it](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_20_52_48.png)
 18. Järgmises aknas sisestame seadme nime ja võtame ära linnukese “Allow me to accsess my medaia outside my home” ja vajutame next
-19. pilt
+19. ![nimi](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_20_55_32.png)
 20. Järgmises aknas lisame meedia kogud vajutades “Add library”
-21. pilt
+21. ![liblary](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_20_56_08.png)
 22. Esimesena lisame filmi katakloogi ja vajutame next
-23. pilt
+23. ![movies](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_20_56_26.png)
 24. Otsime üles Movies kausta /home/server/sambashare/Plex/Movies vajutades nupule “browse for movies folder” ning pärast kausta leidmist “Save changes”
-25. Teeme sama seriaalidega ehk TV showsiga 
-26. Kui seriaalid on tehtud vajutame next
-27. pilt
-28. Nüüd peab ainult vajutama veel done
-29. pilt
-30. valmis võib hakata lisama filme ja seriaale vastavasse kausta
-
-
-
-
-
-
-
-
-## Commandide jaoks näide
-
-1. Clone the repository:
-    ```
-    git clone <repository_url>
-    ```
+25. ![otsimine](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_21_10_19.png)
+26. Teeme sama seriaalidega ehk TV showsiga 
+27. Kui seriaalid on tehtud vajutame next (pildil pole seriaale)
+28. ![kaustad](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_21_10_33.png)
+29. Nüüd peab ainult vajutama veel done
+30. ![done](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_21_10_43.png)
+31. Valmis võib hakata lisama filme ja seriaale vastavasse kausta
