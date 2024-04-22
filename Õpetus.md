@@ -72,7 +72,32 @@ Siin õpetuses ...
 - ![privacy](https://github.com/RaitP/TY_Loputoo/blob/main/Ubuntu%20Installimine/VirtualBox_Ubuntu%20installimine%202_30_01_2024_16_02_00.png)
 - ![ready_go](https://github.com/RaitP/TY_Loputoo/blob/main/Ubuntu%20Installimine/VirtualBox_Ubuntu%20installimine%202_30_01_2024_16_02_08.png)
 
+## Samba installeerimine
+- **NB!** Kõik käsud, mis algavad “sudo” käsusõnaga võivad küsida kasutaja parooli, kui käsk on antud õpetusest, siis võib julgelt parooli panna. Kuna sudo käsk on väga tugev, siis saab sellega palju asju katki teha, kasutage seda ainult vajadusel ja veenduge, et see midagi katki ei teeks
 
+1. Avada terminal (ctrl+alt+t) või alt vasakust nurgast 9 täppi ja sealt Terminal rakendus
+2. Kirjutada sinna ``` sudo apt update ``` ja vajutada klaviatuuril ENTER käsu kinnitamiseks
+3. ![update](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_33_40.png)
+4. Järgmiseks kirjutada ``` sudo apt install samba ``` ja vajuta enter, tuleb kiri “Do you want to continue” kirjutame ``` y ``` ja vajutame ENTER
+5. ![samba](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_34_20.png)
+6. Valisin enda serveri “username”iks **server** ehk järgnev käsk nägi välja minul nii ``` mkdir /home/server/sambashare/ ```
+7. ![dir](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_36_05.png)
+8. Järgmiseks sisestame käsu ``` sudo nano /etc/samba/smb.conf ```
+9. ![conf](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_36_26.png)
+10. Kerime dokumendis alla ja tekitame sinna uued read teksti (punase kasti sees). "server" asemel teie kasutajanimi 
+11. ![tekst](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/Screenshot%202024-03-22%20at%2019.39.26.png)
+12. Seejärel klaviatuuril vajutada ```ctrl``` ```x```
+13. Kirja “Save modified buffer?” juures vajutame ```y```
+14. ![save](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_37_50.png) 
+15. Kirja “file Name to Write: ……” juures vajutame ENTER-it
+16. ![y](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_37_55.png)
+18. Järgmiseks sisestame käsu ```sudo service smbd restart```
+19. ![smbd](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_38_14.png)
+20. Seejärel käsu ``` sudo ufw allow samba ```
+21. ![ufw](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_38_46.png)
+22. Kuna valisin enda serveri “username”’iks **server** ehk järgnev käsk nägi välja minul nii ``` sudo smbpasswd -a server ```, järgnevalt sisestage turvaline parool vajutage klaviatuuril ENTER, selle parooliga saab hiljem teistest arvutitest serverile ligi.
+23. ![kasutaja](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_40_12.png)
+24. Valmis
 
 
 
