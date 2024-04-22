@@ -17,7 +17,7 @@ Siin õpetuses ...
 3. Boot selection pealkirja juurest vajutada SELECT nupule ja valida sealt ubuntu ISO fail
 4. Muid valikuid muutma ei pea
 5. Lõpetuseks peaks Rufus välja nägema midagi sellist
-6. ![Rufus](Ubuntu Installimine/Kuvatõmmis 2024-01-30 162941.png)
+6. [[https://github.com/RaitP/TY_Loputoo/Ubuntu Installimine/Kuvatõmmis 2024-01-30 162941.png|alt=Rufus]]
 
 ## Commandide jaoks näide
 
