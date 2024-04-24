@@ -103,14 +103,14 @@ Siin õpetuses ...
 1. Minna lingile https://www.plex.tv/media-server-downloads/, sealt valida “Plex media server” valiku alt valida Linux, “Choose Distribution” alt valida Ubuntu (16.04+) / Debian (8+) - Intel/AMD 64-bit
 2. 
 3. Minna “download kausta” ja teha parem klikk failil mille äsja alla laadisime ning sealt valida “Open With Other Application”
-4.![application](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_15.png)
+4. ![appli](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_15.png)
 5. Järgmiseks valida Software install ja seejärel Select
-6.![select](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_28.png)
+6. ![select](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_28.png)
 7. Järgmiseks vajutame “Install”
-8.![install](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_55.png)
+8. ![install](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_55.png)
 9. Sisestame kasutaja parooli ja vajutame “Authenticate”
-10.![auth](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_45_15.png)
-11. Nüüd on vaja sisetada mõned käsklused
+10. ![auth](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_45_15.png)
+11. Nüüd on vaja sisetada mõned käsklused terminali
 ```
 mkdir /home/server/sambashare/Plex
 mkdir /home/server/sambashare/Plex/Movies
@@ -123,7 +123,7 @@ sudo service plexmediaserver restart
 13. ![plex](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_47_22.png)
 14. Nüüd tuleb luua Plex konto ja sisse logida
 15. ![konto](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_48_26.png)
-16.Kui konto tehtud ja sisse logitud tuleb ette selline aken, siit peab valima “Got it”
+16. Kui konto tehtud ja sisse logitud tuleb ette selline aken, siit peab valima “Got it”
 17. ![got_it](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_20_52_48.png)
 18. Järgmises aknas sisestame seadme nime ja võtame ära linnukese “Allow me to accsess my medaia outside my home” ja vajutame next
 19. ![nimi](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_20_55_32.png)
@@ -139,3 +139,30 @@ sudo service plexmediaserver restart
 29. Nüüd peab ainult vajutama veel done
 30. ![done](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_22_03_2024_21_10_43.png)
 31. Valmis võib hakata lisama filme ja seriaale vastavasse kausta
+
+## Serverile ligipääs teisest arvutist
+
+1. Serveri paremast nurgast avame väike seaded
+2. pilt
+3. Sealt valmine interneti võrgu **"Wired Connected"**
+4. pilt
+5. Sealt omakorda sätted **"Wired Settings"**
+6. pilt
+7. Sealt vajutame hammasratta peale, mis asub **Wired** sektsiooni juures
+8. pilt
+9. Siit ongi näha "IPv4 Address"
+10. pilt
+11. Nüüd peab minema arvutisse mida soovime serveriga ühendada
+12. Avame failihalduri
+13. pilt
+14. Teeme **"See Arvuti"** peal paremaklõpsu
+15. pilt
+16. Valime seal **"Ühenda võrgudraiv"**
+17. pilt
+18. Kausta valiku juures peab kirjutama ``` \\serveri-ip-aadress\avalik-samba-kaust ``` samuti jätame alles ühenda sisselogimisel uuesti, seejärel vajutame **valmis**
+19. pilt
+20. Nüüd peab siestama mandaadi, mandaadiks on kasutaja nimi minu puhul **server** ja parooliks on **sambas** tehtud parool seejärel vajutame **OK**
+21. pilt
+22. Avaneb serveri avalik kaust kuhu saab faile laadida ja faile võtta, samuti saab siit Plexi filme ja seriaale lisada
+23. pilt
+ 
