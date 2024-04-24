@@ -154,15 +154,15 @@ sudo service plexmediaserver restart
 10. ![ip](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/VirtualBox_Ubuntu%20installimine%202_24_04_2024_18_50_28.png)
 11. Nüüd peab minema arvutisse mida soovime serveriga ühendada
 12. Avame failihalduri
-13. pilt
-14. Teeme **"See Arvuti"** peal paremaklõpsu
-15. pilt
+13. ![haldur](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/failex.png)
+14. Teeme **"See Arvuti"** peal vasak klõpsu ja vajutame **3 punti** peale **"Vaate"** kõrval
+15. ![arvuti](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/seearv.png)
 16. Valime seal **"Ühenda võrgudraiv"**
-17. pilt
+17. ![drive](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/yhenda.png)
 18. Kausta valiku juures peab kirjutama ``` \\serveri-ip-aadress\avalik-samba-kaust ``` samuti jätame alles ühenda sisselogimisel uuesti, seejärel vajutame **valmis**
-19. pilt
-20. Nüüd peab siestama mandaadi, mandaadiks on kasutaja nimi minu puhul **server** ja parooliks on **sambas** tehtud parool seejärel vajutame **OK**
-21. pilt
+19. ![ipa](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/kaust.png)
+20. Nüüd peab siestama mandaadi, mandaadiks on kasutaja nimi minu puhul **server** ja parooliks on **sambas** tehtud parool, jätame enda mandaadi meelde ja seejärel vajutame **OK**
+21. ![mand](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/mandaat.png)
 22. Avaneb serveri avalik kaust kuhu saab faile laadida ja faile võtta, samuti saab siit Plexi filme ja seriaale lisada
-23. pilt
+23. ![avkaust](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/avalikkaust.png)
  
