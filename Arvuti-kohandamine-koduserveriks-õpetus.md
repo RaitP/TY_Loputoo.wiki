@@ -143,15 +143,15 @@ sudo service plexmediaserver restart
 ## Serverile ligipääs teisest arvutist
 
 1. Serveri paremast nurgast avame väike seaded
-2. pilt
+2. ![home](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/VirtualBox_Ubuntu%20installimine%202_24_04_2024_18_46_50.png)
 3. Sealt valmine interneti võrgu **"Wired Connected"**
-4. pilt
+4. ![wired](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/VirtualBox_Ubuntu%20installimine%202_24_04_2024_18_49_31.png)
 5. Sealt omakorda sätted **"Wired Settings"**
-6. pilt
+6. ![set](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/VirtualBox_Ubuntu%20installimine%202_24_04_2024_18_49_49.png)
 7. Sealt vajutame hammasratta peale, mis asub **Wired** sektsiooni juures
-8. pilt
+8. ![wheel](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/VirtualBox_Ubuntu%20installimine%202_24_04_2024_18_50_08.png)
 9. Siit ongi näha "IPv4 Address"
-10. pilt
+10. ![ip](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/VirtualBox_Ubuntu%20installimine%202_24_04_2024_18_50_28.png)
 11. Nüüd peab minema arvutisse mida soovime serveriga ühendada
 12. Avame failihalduri
 13. pilt
