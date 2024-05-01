@@ -31,8 +31,9 @@ Siin õpetuses ...
 11. ![Hoiatus](https://github.com/RaitP/TY_Loputoo/blob/main/Ubuntu%20Installimine/Kuvato%CC%83mmis%202024-01-30%20163115.png)
 12. Programmi töö lõppedes, tekib “Status” pealkirja alla “Ready” rohelisel taustal, nüüd võib programmi sulgeda, vajutada “close”
 13. ![Ready](https://github.com/RaitP/TY_Loputoo/blob/main/Ubuntu%20Installimine/Kuvato%CC%83mmis%202024-01-30%20163733.png)
-14. Nüüd oleks hea mälupulk turvaliselt eemaldada vajutades .....
-15. PILT SELLEST ASJAST WINDOWSIS
+14. Nüüd oleks hea mälupulk turvaliselt väljundada minnes **failihalduris** **See arvuti** peale valida sealt Ubuntu mälupulk teha parem klikk selle peal ja vajutada **Väljuta**
+15. ![valja](https://github.com/RaitP/TY_Loputoo/blob/main/Ubuntu%20Installimine/valja.png)
+16. Eemaldada mälupulk arvutist
 
 ## Ubuntu installimine arvutisse
 
