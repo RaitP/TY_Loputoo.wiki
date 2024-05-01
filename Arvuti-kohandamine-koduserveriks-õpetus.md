@@ -10,14 +10,16 @@ Siin õpetuses ...
 - Mälupulgal olevad failid kustutatakse, ehk tähtsad failid tuleb sealt enne mujale tõsta.
 2. Installida Rufus programm (open source tasuta)
 - https://rufus.ie/en/
+- valida **Standard ** **Windows x64** windowsi arvutil tehes
 3. Ubuntu ISO faili alla laadmine 
 - https://ubuntu.com/download/desktop
+- Kasutatud lõputöös Ubuntu 22.04
 4. Sisestada Mälupulk arvutisse
 
 ## Rufus 4.3.2090 kasutamine
 
 1. Avada rufus programm
-2. Veenduda et Device pealkirja all on valitud õige mälupulk vajadusel vahetada
+2. Veenduda, et Device pealkirja all on valitud õige mälupulk vajadusel vahetada
 3. Boot selection pealkirja juurest vajutada SELECT nupule ja valida sealt ubuntu ISO fail
 4. Muid valikuid muutma ei pea
 5. Lõpetuseks peaks Rufus välja nägema midagi sellist
@@ -43,7 +45,7 @@ Siin õpetuses ...
 - F2
 - ESC
 - DEL
-4. Sealt valida USB või Bootable USB või external device/storage, jällegi erineb arvutitel
+4. Sealt valida USB või Bootable USB või external device/storage, jällegi erineb arvutitel, minul oli "USB -> UEFI ja mälupulga-nimi"
 5. Avaneb uus ekraan, siit valida “try or install ubuntu”
 6. ![Try_or_install](https://github.com/RaitP/TY_Loputoo/blob/main/Ubuntu%20Installimine/VirtualBox_Ubuntu%20installimine_30_01_2024_15_36_57.png)
 7. Järgmisena vajutada "install ubuntu"
@@ -75,7 +77,7 @@ Siin õpetuses ...
 - ![ready_go](https://github.com/RaitP/TY_Loputoo/blob/main/Ubuntu%20Installimine/VirtualBox_Ubuntu%20installimine%202_30_01_2024_16_02_08.png)
 
 ## Samba installeerimine
-- **NB!** Kõik käsud, mis algavad “sudo” käsusõnaga võivad küsida kasutaja parooli, kui käsk on antud õpetusest, siis võib julgelt parooli panna. Kuna sudo käsk on väga tugev, siis saab sellega palju asju katki teha, kasutage seda ainult vajadusel ja veenduge, et see midagi katki ei teeks
+- **NB!** Kõik käsud, mis algavad “sudo” käsusõnaga võivad küsida kasutaja parooli, kui käsk on antud õpetusest, siis võib julgelt parooli panna. Kuna sudo käsk on väga tugev, siis saab sellega palju asju katki teha, kasutage seda ainult vajadusel ja veenduge, et see midagi katki ei teeks. Parooli kirjutades ei ole näha! Peab õige parooli sisestama ja **ENTER **vajutama
 
 1. Avada terminal (ctrl+alt+t) või alt vasakust nurgast 9 täppi ja sealt Terminal rakendus
 2. Kirjutada sinna ``` sudo apt update ``` ja vajutada klaviatuuril ENTER käsu kinnitamiseks
@@ -97,13 +99,13 @@ Siin õpetuses ...
 19. ![smbd](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_38_14.png)
 20. Seejärel käsu ``` sudo ufw allow samba ```
 21. ![ufw](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_38_46.png)
-22. Kuna valisin enda serveri “username”’iks **server** ehk järgnev käsk nägi välja minul nii ``` sudo smbpasswd -a server ```, järgnevalt sisestage turvaline parool vajutage klaviatuuril ENTER, selle parooliga saab hiljem teistest arvutitest serverile ligi.
+22. Kuna valisin enda serveri “username”’iks **server** ehk järgnev käsk nägi välja minul nii ``` sudo smbpasswd -a server ```, järgnevalt sisestage uus turvaline parool vajutage klaviatuuril ENTER, selle parooliga saab hiljem teistest arvutitest serverile ligi.
 23. ![kasutaja](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_40_12.png)
 24. Valmis
 
 ## Plex media serveri installlerimine
 1. Minna lingile https://www.plex.tv/media-server-downloads/, sealt valida “Plex media server” valiku alt valida Linux, “Choose Distribution” alt valida Ubuntu (16.04+) / Debian (8+) - Intel/AMD 64-bit
-2. 
+2. ![plex](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/Kuvat%C3%B5mmis%202024-05-01%20235919.png)
 3. Minna “download kausta” ja teha parem klikk failil mille äsja alla laadisime ning sealt valida “Open With Other Application”
 4. ![appli](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_15.png)
 5. Järgmiseks valida Software install ja seejärel Select
@@ -112,7 +114,7 @@ Siin õpetuses ...
 8. ![install](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_44_55.png)
 9. Sisestame kasutaja parooli ja vajutame “Authenticate”
 10. ![auth](https://github.com/RaitP/TY_Loputoo/blob/main/Samba%20ja%20Plex/VirtualBox_Ubuntu%20installimine%202_01_02_2024_11_45_15.png)
-11. Nüüd on vaja sisetada mõned käsklused terminali
+11. Nüüd on vaja sisetada mõned käsklused terminali jällegi minu "kasutaja" nimi on **server**
 ```
 mkdir /home/server/sambashare/Plex
 mkdir /home/server/sambashare/Plex/Movies
@@ -157,7 +159,7 @@ sudo service plexmediaserver restart
 11. Nüüd peab minema arvutisse mida soovime serveriga ühendada
 12. Avame failihalduri
 13. ![haldur](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/failex.png)
-14. Teeme **"See Arvuti"** peal vasak klõpsu ja vajutame **3 punti** peale **"Vaate"** kõrval
+14. Teeme **"See Arvuti"** peal vasak klõpsu ja vajutame **3 punkti** peale **"Vaate"** kõrval
 15. ![arvuti](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/seearv.png)
 16. Valime seal **"Ühenda võrgudraiv"**
 17. ![drive](https://github.com/RaitP/TY_Loputoo/blob/main/server_yhendamine/yhenda.png)
