@@ -5,12 +5,14 @@ Siin õpetuses ...
 
 ## Ettevalmistus
 
+0. Töötav Arvuti
 1. Mälupulk vähemalt 8gb
 - Mälupulgal olevad failid kustutatakse, ehk tähtsad failid tuleb sealt enne mujale tõsta.
 2. Installida Rufus programm (open source tasuta)
 - https://rufus.ie/en/
 3. Ubuntu ISO faili alla laadmine 
 - https://ubuntu.com/download/desktop
+4. Sisestada Mälupulk arvutisse
 
 ## Rufus 4.3.2090 kasutamine
 
@@ -32,7 +34,7 @@ Siin õpetuses ...
 
 ## Ubuntu installimine arvutisse
 
-1. Mälupulk arvutisse
+1. Sisestada mälupulk serveri arvutisse
 2. Arvuti tööle (enne käivitamist lugege järgmist punkti)
 3. Peale arvuti käivitamise nuppu vajutust peab klaviatuuril vajutama järjestiku mitmeid kordi “Boot menu nuppu” nii kaua kuni avaneb boot menu ekraan, nupud on arvutitel kahjuks erinevad, mõned näited
 - F12
