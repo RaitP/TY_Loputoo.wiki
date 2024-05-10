@@ -1,7 +1,7 @@
 # Arvuti kohandamine koduserveriks
 
 ## Sissejuhatus
-Siin õpetuses ...
+Juhendis antakse ülevaade sammudest, mida peab tegema arvuti kohandamiseks koduserveriks.
 
 ## Ettevalmistus
 
